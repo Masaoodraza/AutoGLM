@@ -61,6 +61,7 @@ def create_task():
         # --- FIX FOR LIST VS DICT ERROR ---
         # Agar parsed khud ek list hai, to wahi steps hain. 
         # Agar dictionary hai, to usme se "steps" key nikaalo.
+        # --- main.py update inside create_task ---
         if isinstance(parsed, list):
             final_steps = parsed
         else:
@@ -69,9 +70,10 @@ def create_task():
         tasks[task_id] = {
             "device_id": None,
             "task_text": task_text,
-            "steps": final_steps,
+            "steps": final_steps,  # Ensure this is a clean list
             "status": "READY"
         }
+        print(f"Task Created with {len(final_steps)} steps.") # Debugging ke liye
 
         return jsonify({"task_id": task_id})
 
