@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AutoGLM Phone Automation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container" id="container">
+
+    <header>
+        <h1>AutoGLM Automation Dashboard</h1>
+        <p class="subtitle">Control & monitor connected Android devices</p>
+    </header>
+
+    <div class="grid">
+
+        <!-- Devices -->
+        <div class="card">
+            <h2>Connected Devices</h2>
+            <div id="devices" class="list">Loading...</div>
+        </div>
+
+        <!-- Create Task -->
+        <div class="card">
+            <h2>Create Task</h2>
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="e.g. Open WhatsApp and send message to John"
+
+            />
+            <button onclick="handlerecording()">
+                rec
+            </button>
+            <button onclick="submitTask()">Submit Task</button>
+        </div>
+
+    </div>
+
+    <!-- Tasks -->
+    <div class="card full">
+        <h2>Tasks</h2>
+        <div id="tasks" class="list">Loading...</div>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
